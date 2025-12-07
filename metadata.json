@@ -1,0 +1,5 @@
+{
+  "name": "合格への軌跡 (Exam Tracker)",
+  "description": "大学受験の過去問成績を管理・可視化するアプリ。年度ごとの得点率と合格最低点を記録し、折れ線グラフで推移を確認できます。",
+  "requestFramePermissions": []
+}
